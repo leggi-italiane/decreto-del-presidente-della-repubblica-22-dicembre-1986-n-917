@@ -111,7 +111,7 @@
 - [Art. 98. · Prestiti obbligazionari](art-098.md)
 - [Art. 99. · Annullamento di azioni proprie](art-099.md)
 - [Art. 100. · Cessioni obbligatorie di partecipazioni sociali](art-100.md)
-- [Art. 101. · Oneri fiscali](art-101.md)
+- [Art. 101.](art-101.md)
 - [Art. 102. · Riporto delle perdite](art-102.md)
 - [Art. 103. · Imprese di assicurazione](art-103.md)
 - [Art. 104. · Banca d'Italia e Ufficio italiano dei cambi](art-104.md)
