@@ -24,6 +24,8 @@ h) le erogazioni liberali in denaro a favore dello Stato, di enti o istituzioni 
 
 i) le erogazioni liberali in denaro, per importo non superiore al 2 per cento del reddito complessivo dichiarato, a favore di enti o istituzioni pubbliche, fondazioni e associazioni legalmente riconosciute che senza scopo di lucro svolgono esclusivamente attivita' nello spettacolo, effettuate per la realizzazione di nuove strutture, per il restauro ed il potenziamento delle strutture esistenti, nonche' per la produzione nei vari settori dello spettacolo. Le erogazioni non utilizzate per tali finalita' dal percipiente entro il termine di due anni dalla data del ricevimento affluiscono, nella loro totalita', all'entrata dello Stato.
 
+1-bis. Dall'imposta lorda si detrae un importo pari al 22 per cento per le erogazioni liberali in denaro in favore dei partiti e movimenti politici per importi compresi tra 500.000 e 50 milioni di lire effettuate mediante versamento bancario o postale
+
 2. Per gli oneri indicati alle lettere c ), e ) e f) del comma 1 la detrazione spetta anche se sono stati sostenuti nell'interesse delle persone indicate nell'articolo 12 che si trovino nelle condizioni ivi previste, fermo restando, per gli oneri di cui alla lettera f), il limite complessivo ivi stabilito.
 
 3. Per gli oneri di cui alle lettere a ), g ), h ) e i) del comma 1 sostenuti dalle societa' semplici di cui all'articolo 5 la detrazione spetta ai singoli soci nella stessa proporzione prevista nel menzionato articolo 5 ai fini della imputazione del reddito.
