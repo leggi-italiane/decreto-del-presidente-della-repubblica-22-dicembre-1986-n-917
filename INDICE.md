@@ -18,6 +18,7 @@
 - [Art. 12. · (Detrazioni per carichi di famiglia)](art-012.md)
 - [Art. 13. · (Altre detrazioni)](art-013.md)
 - [Art. 13-bis. · (Detrazioni per oneri)](art-013-bis.md)
+- [Art. 13-ter. · (Detrazioni per canoni di locazione)](art-013-ter.md)
 - [Art. 14. · Credito di imposta per gli utili distribuiti da societa' ed enti](art-014.md)
 - [Art. 15. · Credito di imposta per i redditi prodotti all'estero](art-015.md)
 - [Art. 16. · Tassazione separata](art-016.md)
