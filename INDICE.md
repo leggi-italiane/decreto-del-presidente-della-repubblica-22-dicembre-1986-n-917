@@ -14,6 +14,7 @@
 - [Art. 8. · Determinazione del reddito complessivo](art-008.md)
 - [Art. 9. · Determinazione dei redditi e delle perdite](art-009.md)
 - [Art. 10. · (Oneri deducibili)](art-010.md)
+- [Art. 10-bis. · (Deduzione per assicurare la progressivita' dell'imposizione)](art-010-bis.md)
 - [Art. 11. · Determinazione dell'imposta](art-011.md)
 - [Art. 12. · (Detrazioni per carichi di famiglia)](art-012.md)
 - [Art. 13. · (Altre detrazioni)](art-013.md)

@@ -16,4 +16,4 @@ d) prevalenza delle componenti negative inerenti all'attivita' commerciale rispe
 
 L'iscrizione nell'inventario deve essere effettuata entro sessanta giorni dall'inizio del periodo di imposta in cui ha effetto il mutamento di qualifica secondo i criteri di cui al decreto del Presidente della Repubblica 23 dicembre 1974, n. 689.
 
-4. Le disposizioni di cui ai commi 1 e 2 non si applicano agli enti ecclesiastici riconosciuti come persone giuridiche agli effetti civili.
+4. Le disposizioni di cui ai commi 1 e 2 non si applicano agli enti ecclesiastici riconosciuti come persone giuridiche agli effetti civili ed alle associazioni sportive dilettantistiche.
