@@ -24,6 +24,7 @@
 - [Art. 16. · Tassazione separata](art-016.md)
 - [Art. 16-bis. · (Imposizione sostitutiva dei redditi di capitale di fonte estera)](art-016-bis.md)
 - [Art. 17. · Indennita' di fine rapporto](art-017.md)
+- [Art. 17-bis.](art-017-bis.md)
 - [Art. 18. · Determinazione dell'imposta per gli altri redditi tassati separatamente](art-018.md)
 - [Art. 19. · Scomputo degli acconti](art-019.md)
 - [Art. 20. · Applicazione dell'imposta ai non residenti](art-020.md)
