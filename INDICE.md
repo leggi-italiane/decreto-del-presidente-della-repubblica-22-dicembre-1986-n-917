@@ -107,6 +107,7 @@
 - [Capo II · SOCIETA' ED ENTI COMMERCIALI](altro/chp_X.md)
 - [Art. 95. · Reddito complessivo](art-095.md)
 - [Art. 96. · Dividendi esteri](art-096.md)
+- [Art. 96-bis. · (Dividendi distribuiti da societa' non residenti)](art-096-bis.md)
 - [Art. 97. · Sopraprezzi di emissione e interessi di conguaglio](art-097.md)
 - [Art. 98. · Prestiti obbligazionari](art-098.md)
 - [Art. 99. · Annullamento di azioni proprie](art-099.md)
