@@ -72,6 +72,7 @@
 - [Capo VI · REDDITI DI IMPRESA](altro/chp_VII.md)
 - [Art. 55. · Redditi d'impresa](art-055.md)
 - [Art. 56. · Determinazione del reddito d'impresa](art-056.md)
+- [Art. 56-bis. · (Altre attivita' agricole)](art-056-bis.md)
 - [Art. 57. · Ricavi](art-057.md)
 - [Art. 58. · Plusvalenze](art-058.md)
 - [Art. 59. · Dividendi](art-059.md)
