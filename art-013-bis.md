@@ -12,6 +12,8 @@ Dette spese sono costituite esclusivamente dalle spese mediche e di assistenza s
 
 c-bis) le spese veterinarie, fino all'importo di lire 750.000, limitatamente alla parte che eccede lire 250.000. Con decreto del Ministero delle finanze sono individuate le tipologie di animali per le quali spetta la detraibilita' delle predette spese;
 
+c-ter) le spese sostenute per i servizi di interpretariato dai soggetti riconosciuti sordomuti, ai sensi della legge 26 maggio 1970, n. 381;
+
 d) le spese funebri sostenute in dipendenza della morte di persone indicate nell'articolo 433 del codice civile e di affidati o affiliati, per importo non superiore a 3 milioni di lire per ciascuna di esse;
 
 e) le spese per frequenza di corsi di istruzione secondaria e universitaria, in misura non superiore a quella stabilita per le tasse e i contributi degli istituti statali;
@@ -34,7 +36,7 @@ i-bis) le erogazioni liberali in denaro, per importo non superiore a 4 milioni d
 
 i-ter) le erogazioni liberali in denaro, per un importo complessivo in ciascun periodo di imposta non superiore a due milioni di lire, in favore delle societa' sportive dilettantistiche, a condizione che il versamento di tali erogazioni sia eseguito tramite banca o ufficio postale, ovvero secondo altre modalita' stabilite con decreto del Ministro delle finanze da emanare ai sensi dell'articolo 17, comma 3, della legge 23 agosto 1988, n. 400.
 
-i-quater) le erogazioni liberali in denaro, per importo non superiore a 4 milioni di lire, a favore delle associazioni di promozione sociale iscritte nei registri previsti dalle vigenti disposizioni di legge. Si applica l'ultimo periodo della lettera i-bis
+i-quater) le erogazioni liberali in denaro, per importo non superiore a 4 milioni di lire, a favore delle associazioni di promozione sociale iscritte nei registri previsti dalle vigenti disposizioni di legge. Si applica l'ultimo periodo della lettera i-bis)
 
 1-bis. Dall'imposta lorda si detrae un importo pari al 22 per cento per le erogazioni liberali in denaro in favore dei partiti e movimenti politici per importi compresi tra 100.000 e 200 milioni di lire effettuate mediante versamento bancario o postale.
 
@@ -44,4 +46,4 @@ i-quater) le erogazioni liberali in denaro, per importo non superiore a 4 milion
 
 2. Per gli oneri indicati alle lettere c ), e ) e f) del comma 1 la detrazione spetta anche se sono stati sostenuti nell'interesse delle persone indicate nell'articolo 12 che si trovino nelle condizioni ivi previste, fermo restando, per gli oneri di cui alla lettera f), il limite complessivo ivi stabilito. Per gli oneri di cui alla lettera c) del medesimo comma 1 sostenuti nell'interesse delle persone indicate nell'articolo 12 che non si trovino nelle condizioni previste dal comma 3 del medesimo articolo, affette da patologie che danno diritto all'esenzione dalla partecipazione alla spesa sanitaria, la detrazione spetta per la parte che non trova capienza nell'imposta da esse dovuta, relativamente alle sole spese sanitarie riguardanti tali patologie, ed entro il limite annuo di lire 12.000.000.
 
-3. Per gli oneri di cui alle lettere a), g), h), i) ed i-bis) del comma 1 sostenuti dalle societa' semplici di cui all'articolo 5 la detrazione spetta ai singoli soci nella stessa proporzione prevista nel menzionato articolo 5 ai fini della imputazione del reddito.
+3. Per gli oneri di cui alle lettere a), g), h), h-bis), i), i-bis) e i-quater) del comma 1 sostenuti dalle societa' semplici di cui all'articolo 5 la detrazione spetta ai singoli soci nella stessa proporzione prevista nel menzionato articolo 5 ai fini della imputazione del reddito.
