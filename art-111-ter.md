@@ -1,5 +1,3 @@
-## Art. 111-ter. · (Organizzazioni non lucrative di utilita' sociale)
+## Art. 111-ter.
 
-1. Per le organizzazioni non lucrative di utilita' sociale (ONLUS), ad eccezione delle societa' cooperative, non costituisce esercizio di attivita' commerciale lo svolgimento delle attivita' istituzionali nel perseguimento di esclusive finalita' di solidarieta' sociale.
-
-2. I proventi derivanti dall'esercizio delle attivita' direttamente connesse non concorrono alla formazione del reddito imponibile.
+IL D.LGS. 12 DICEMBRE 2003, N.344 HA DISPOSTO LA TOTALE MODIFICA DEL PRESENTE PROVVEDIMENTO RIDEFINENDONE LA STRUTTURA DI TITOLI, CAPI ED ARTICOLI

@@ -1,5 +1,3 @@
-## Art. 110-bis. · (Detrazioni d'imposta per oneri)
+## Art. 110-bis.
 
-1. Dall'imposta lorda si detrae, fino alla concorrenza del suo ammontare, un importo pari al 22 per cento degli oneri indicati alle lettere a ), g ), h ), h-bis) e i) del comma 1 dell'articolo 13-bis.
-
-La detrazione spetta a condizione che i predetti oneri non siano deducibili nella determinazione dei singoli redditi che concorrono a formare il reddito complessivo. In caso di rimborso degli oneri per i quali si e' fruito della detrazione l'imposta dovuta per il periodo nel quale l'ente ha conseguito il rimborso e' aumentata di un importo pari al 22 per cento dell'onere rimborsato.
+IL D.LGS. 12 DICEMBRE 2003, N.344 HA DISPOSTO LA TOTALE MODIFICA DEL PRESENTE PROVVEDIMENTO RIDEFINENDONE LA STRUTTURA DI TITOLI, CAPI ED ARTICOLI

@@ -1,3 +1,3 @@
-## Art. 105-bis. · (Versamenti integrativi)
+## Art. 105-bis.
 
-1. Ferma rimanendo la disposizione dell'articolo 105, comma 3, ultimo periodo, ai fini della attribuzione del credito d'imposta di cui all'articolo 14 le societa' e gli enti indicati alle lettere a) e b) del comma 1 dell'articolo 87 possono incrementare l'ammontare indicato alla lettera a) del comma 1 dell'articolo 105 di una imposta corrispondente al credito stesso. Se sono distribuiti riserve o fondi, l'imposta va assolta entro il termine per il versamento del saldo dell'imposta relativa al periodo nel quale la deliberazione di distribuzione e' stata adottata. Se sono distribuiti gli utili di esercizio, l'imposta va assolta entro il termine per il versamento del saldo dell'imposta liquidata nella dichiarazione dei redditi di cui all'articolo 105, comma 3, primo periodo. Si applicano le disposizioni dell'articolo 105, comma 6, nonche' quelle degli articoli 9 e 92 del decreto del Presidente della Repubblica 29 settembre 1973, n. 602.
+IL D.LGS. 12 DICEMBRE 2003, N.344 HA DISPOSTO LA TOTALE MODIFICA DEL PRESENTE PROVVEDIMENTO RIDEFINENDONE LA STRUTTURA DI TITOLI, CAPI ED ARTICOLI
