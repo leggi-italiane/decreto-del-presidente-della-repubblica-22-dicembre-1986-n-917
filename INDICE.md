@@ -88,7 +88,7 @@
 - [Art. 77. · Beni relativi all'impresa](art-077.md)
 - [Art. 78. · Imprese di allevamento](art-078.md)
 - [Art. 79. · Imprese minori](art-079.md)
-- [Art. 80. · Particolari categorie di imprese minori](art-080.md)
+- [Art. 80. · (Imprese minime)](art-080.md)
 - [Capo VII · REDDITI DIVERSI](altro/chp_VIII.md)
 - [Art. 81. · Redditi diversi](art-081.md)
 - [Art. 82. · Plusvalenze](art-082.md)
