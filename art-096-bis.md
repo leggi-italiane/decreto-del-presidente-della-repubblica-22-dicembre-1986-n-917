@@ -32,14 +32,16 @@ imposto sobre o rendimento das pessoas colectivas in Portogallo;
 
 corporation tax nel Regno Unito, o a qualsiasi altra imposta che venga a sostituire una delle imposte sopraindicate.
 
-2-bis. A seguito dell'ingresso di nuovi Stati nella Comunita' europea, con decreto del Ministro delle finanze e' integrato l'elenco delle imposte di cui alla lettera c) del comma 2
+2-bis. A seguito dell'ingresso di nuovi Stati nella Comunita' europea, con decreto del Ministro delle finanze e' integrato l'elenco delle imposte di cui alla lettera c) del comma 2.
 
-3. COMMA ABROGATO DAL D.LGS. 18 DICEMBRE 1997, N.467.
+2-ter. Le disposizioni del comma 1 possono essere applicate anche per le partecipazioni in societa', residenti in Stati non appartenenti all'Unione europea, soggette ad un regime di tassazione non privilegiato in ragione dell'esistenza di un livello di tassazione analogo a quello applicato in Italia nonche' di un adeguato scambio di informazioni, da individuare con decreti del Ministro delle finanze da pubblicare nella Gazzetta Ufficiale. Con i medesimi decreti possono essere individuate modalita' e condizioni per l'applicazione del presente comma.
 
-4. COMMA ABROGATO DAL D.LGS. 18 DICEMBRE 1997, N.467.
+3. COMMA ABROGATO DAL D.LGS. 18 DICEMBRE 1997, N. 467.
+
+4. COMMA ABROGATO DAL D.LGS. 18 DICEMBRE 1997, N. 467.
 
 5. Ai fini degli articoli 61 e 66, le minusvalenze non sono deducibili per la quota eventualmente determinatasi per effetto della distribuzione degli utili che non concorrono a formare il reddito ai sensi del presente articolo.
 
-6. Ai fini dell'applicazione del comma 1 dell'art. 113 le disposizioni di cui ai commi precedenti sono applicabili solo alle stabili organizzazioni nel territorio dello Stato di societa' ed enti commerciali aventi i requisiti indicati nel comma 2.
+6. Ai fini dell'applicazione del comma 1 dell'art. 113 le disposizioni di cui ai commi precedenti sono applicabili solo alle stabili organizzazioni nel territorio dello Stato di societa' ed enti commerciali aventi i requisiti indicati nel comma 2 ovvero nel comma 2-ter.
 
-7. Alle societa' di cui al comma 1 che risultano controllate direttamente o indirettamente da uno o piu' soggetti non residenti in Stati della Comunita' europea le disposizioni di cui al presente articolo si applicano a condizione che dimostrino di non essere state costituite allo scopo esclusivo o principale di beneficiare del re- gime in esame. A tal fine per l'assunzione delle prove da parte dell'Amministrazione finanziaria si applicano le procedure di cui ai commi 12 e 13 dell'art. 11 della legge 30 dicembre 1991, n. 413.
+7. COMMA ABROGATO DALLA L. 21 NOVEMBRE 2000, N.342.

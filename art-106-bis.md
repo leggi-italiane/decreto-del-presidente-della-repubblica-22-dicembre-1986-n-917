@@ -1,3 +1,3 @@
-## Art. 106-bis. · (Credito d'imposta figurativo)
+## Art. 106-bis. · (Credito per le imposte pagate all'estero e credito d'imposta figurativo)
 
-1. L'imposta relativa ai redditi prodotti all'estero, per i quali in base alle convenzioni contro le doppie imposizioni sui redditi e' riconosciuto il credito d'imposta figurativo, e' computata fino a concorrenza di detto credito nell'ammontare delle imposte di cui al comma 4 dell'articolo 105, secondo i criteri previsti per gli utili di cui al numero 2 di tale comma.
+1. L'imposta corrispondente al credito per le imposte pagate all'estero di cui all'articolo 15, nonche' quella relativa ai redditi prodotti all'estero, per i quali in base alle convenzioni contro le doppie imposizioni sui redditi e' riconosciuto il credito d'imposta figurativo, sono computate, fino a concorrenza dei predetti crediti, nell'ammontare delle imposte di cui al comma 4 dell'articolo 105, recante adempimenti per l'attribuzione del credito di imposta ai soci o partecipanti sugli utili distribuiti, secondo i criteri previsti per gli utili di cui al numero 2) del predetto comma

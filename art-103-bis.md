@@ -14,4 +14,6 @@ c) per i contratti di compravendita di valute, il valore determinato ai sensi de
 
 d) in tutti gli altri casi, il valore determinato secondo i criteri di cui alla lettera c) del comma 4 dell'articolo 9.
 
+2-bis. I criteri di valutazione previsti dal comma 2 si applicano anche per i soggetti, diversi dagli enti creditizi e finanziari, che nei conti annuali valutano le operazioni fuori bilancio di cui al comma 1
+
 3. Se le operazioni di cui al comma 1 sono poste in essere con finalita' di copertura dei rischi relativi ad attivita' e passivita' produttive di interessi, i relativi componenti positivi e negativi concorrono a formare il reddito, secondo lo stesso criterio di imputazione degli interessi, se le operazioni hanno finalita' di copertura di rischi connessi a specifiche attivita' e passivita', ovvero secondo la durata del contratto, se le operazioni hanno finalita' di copertura di rischi connessi ad insiemi di attivita' e passivita'. A tal fine l'operazione si considera di copertura quando ha l'obiettiva funzione di ridurre o trasferire il rischio di variazione del valore di singole attivita' e passivita' o di insiemi di attivita' e passivita'.
