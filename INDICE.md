@@ -98,7 +98,7 @@
 - [TITOLO II · IMPOSTA SUL REDDITO DELLE PERSONE GIURIDICHE Capo I DISPOSIZIONI GENERALI](altro/chp_IX.md)
 - [Art. 86. · Presupposto dell'imposta](art-086.md)
 - [Art. 87. · Soggetti passivi](art-087.md)
-- [Art. 88. · Stato ed enti pubblici](art-088.md)
+- [Art. 88. · (Stato ed enti pubblici) )](art-088.md)
 - [Art. 89. · Base imponibile](art-089.md)
 - [Art. 90. · Periodo di imposta](art-090.md)
 - [Art. 91. · Aliquota dell'imposta](art-091.md)
