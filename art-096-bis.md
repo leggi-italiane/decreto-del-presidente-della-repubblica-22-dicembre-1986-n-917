@@ -1,6 +1,6 @@
 ## Art. 96-bis. · (Dividendi distribuiti da societa' non residenti)
 
-1. Gli utili distribuiti, in occasione diversa dalla liquidazione, da societa' non residenti aventi i requisiti di cui al comma successivo, se la partecipazione diretta nel loro capitale e' non inferiore al 25 per cento ed e' detenuta ininterrottamente per almeno un anno, non concorrono alla formazione del reddito della societa' o dell'ente ricevente per il 95 per cento del loro ammontare e, tuttavia, detto importo rileva agli effetti della determinazione dell'ammontare delle imposte di cui al comma 4 dell'articolo 105, secondo i criteri previsti per i proventi di cui al numero 1 di tale comma
+1. Gli utili distribuiti, in occasione diversa dalla liquidazione, da societa' non residenti aventi i requisiti di cui al comma successivo, se la partecipazione diretta nel loro capitale e' non inferiore al 25 per cento ed e' detenuta ininterrottamente per almeno un anno, non concorrono alla formazione del reddito della societa' o dell'ente ricevente per il 95 per cento del loro ammontare e, tuttavia, detto importo rileva agli effetti della determinazione dell'ammontare delle imposte di cui al comma 4 dell'articolo 105, secondo i criteri previsti per i proventi di cui al numero 1 di tale comma.
 
 2. La disposizione di cui al comma 1 si applica se la societa' non residente:
 
@@ -31,6 +31,8 @@ vennootschapsbelasting nei Paesi Bassi;
 imposto sobre o rendimento das pessoas colectivas in Portogallo;
 
 corporation tax nel Regno Unito, o a qualsiasi altra imposta che venga a sostituire una delle imposte sopraindicate.
+
+2-bis. A seguito dell'ingresso di nuovi Stati nella Comunita' europea, con decreto del Ministro delle finanze e' integrato l'elenco delle imposte di cui alla lettera c) del comma 2
 
 3. COMMA ABROGATO DAL D.LGS. 18 DICEMBRE 1997, N.467.
 
