@@ -138,6 +138,7 @@
 - [TITOLO IV · DISPOSIZIONI COMUNI](altro/chp_XIV.md)
 - [Art. 122. · Trasformazione della societa'](art-122.md)
 - [Art. 123. · Fusione di societa'](art-123.md)
+- [Art. 123-bis. · (Scissione di societa')](art-123-bis.md)
 - [Art. 124. · Liquidazione ordinaria](art-124.md)
 - [Art. 125. · Fallimento e liquidazione coatta](art-125.md)
 - [Art. 126. · Applicazione analogica](art-126.md)
