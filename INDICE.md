@@ -25,6 +25,7 @@
 - [Art. 18. · Determinazione dell'imposta per gli altri redditi tassati separatamente](art-018.md)
 - [Art. 19. · Scomputo degli acconti](art-019.md)
 - [Art. 20. · Applicazione dell'imposta ai non residenti](art-020.md)
+- [Art. 20-bis.](art-020-bis.md)
 - [Art. 21. · Determinazione dell'imposta dovuta dai non residenti](art-021.md)
 - [Capo II · REDDITI FONDIARI](altro/chp_III.md)
 - [Art. 22. · Redditi fondiari](art-022.md)
