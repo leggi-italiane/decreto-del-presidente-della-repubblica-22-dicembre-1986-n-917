@@ -34,4 +34,4 @@ b) le quote di ammortamento dei beni materiali e immateriali nonche' le spese di
 
 15. Nei confronti della societa' soggetta all'IRPEG beneficiaria della scissione di una societa' non soggetta a tale imposta e nei confronti della societa' del secondo tipo beneficiaria della scissione di una societa' del primo tipo si applicano anche, in quanto possibile, rispettivamente i commi 3 e 4 dell'art. 122, considerando a tal fine la societa' scissa come trasformata per la quota di patrimonio netto trasferita alla beneficiaria.
 
-16. Le disposizioni dell'art. 10 della legge 29 dicembre 1990, n. 408, sono da intepretare nel senso che si applicano anche alle operazioni di scissione, disconoscendosi in ogni caso i vantaggi tributari nell'ipotesi di scissioni non aventi per oggetto aziende o complessi aziendali, anche sotto forma di partecipazioni, ovvero in quelle di assegnazione ai partecipanti di ciascuno dei soggetti beneficiari di azioni o quote in misura non proporzionale alle rispettive partecipazioni nella societa' scissa.
+16. COMMA SOPPRESSO DAL D. LGS. 8 OTTOBRE 1997, N.358.
