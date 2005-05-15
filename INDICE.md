@@ -13,7 +13,7 @@
 - [Art. 7. · Periodo di imposta](art-007.md)
 - [Art. 8. · Determinazione del reddito complessivo](art-008.md)
 - [Art. 9. · Determinazione dei redditi e delle perdite](art-009.md)
-- [Art. 10. · Oneri deducibili](art-010.md)
+- [Art. 10. · (Oneri deducibili)](art-010.md)
 - [Art. 10-bis.](art-010-bis.md)
 - [Art. 11. · Deduzione per assicurare la progressivita' dell'imposizione](art-011.md)
 - [Art. 12. · Deduzioni per oneri di famiglia](art-012.md)
