@@ -124,6 +124,7 @@
 - [Art. 100. · Oneri di utilita' sociale](art-100.md)
 - [Art. 101. · Minusvalenze patrimoniali, sopravvenienze passive e perdite](art-101.md)
 - [Art. 102. · Ammortamento dei beni materiali](art-102.md)
+- [Art. 102-bis. · (Ammortamento dei beni materiali strumentali per l'esercizio di alcune attivita' regolate)](art-102-bis.md)
 - [Art. 103. · Ammortamento dei beni immateriali](art-103.md)
 - [Art. 103-bis.](art-103-bis.md)
 - [Art. 104. · Ammortamento finanziario dei beni gratuitamente devolvibili](art-104.md)
