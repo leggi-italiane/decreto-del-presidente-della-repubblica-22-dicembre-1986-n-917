@@ -232,6 +232,7 @@
 - [Art. 185. · Terreni e fabbricati soggetti a regimi vincolistici](art-185.md)
 - [Art. 186. · Societa' civili](art-186.md)
 - [Art. 187. · Eredita' giacente](art-187.md)
+- [Art. 188-bis. · (Campione d'Italia)](art-188-bis.md)
 - [Art. 189. · Riferimenti legislativi ad imposte abolite](art-189.md)
 - [Art. 190. · Redditi dei fabbricati](art-190.md)
 - [Art. 191. · Disposizioni in materia di agevolazioni tributarie](art-191.md)
