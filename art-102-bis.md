@@ -16,7 +16,7 @@ b) nell'appendice 1 della relazione tecnica alla delibera 30 gennaio 2004, n. 5,
 
 Le quote di ammortamento del costo dei beni di cui al comma 1 sono deducibili a partire dall'esercizio di entrata in funzione del bene e, per i beni ceduti o devoluti all'ente concessionario, fino al periodo d'imposta in cui avviene il trasferimento e in proporzione alla durata del possesso.
 
-4. Non e' ammessa alcuna ulteriore deduzione per ammortamento anticipato o per una piu' intensa utilizzazione dei beni rispetto a quella normale del settore.
+4. COMMA ABROGATO DALLA L. 24 DICEMBRE 2007, N. 244.
 
 5. Le eventuali modifiche delle vite utili di cui al comma 2, deliberate ai fini tariffari dall'Autorita' per l'energia elettrica e il gas successivamente all'entrata in vigore della presente disposizione, rilevano anche ai fini della determinazione delle quote di ammortamento deducibili.
 
@@ -24,4 +24,4 @@ Le quote di ammortamento del costo dei beni di cui al comma 1 sono deducibili a 
 
 7. Le disposizioni del presente articolo si applicano esclusivamente ai beni classificabili nelle categorie omogenee individuate dall'Autorita' per l'energia elettrica e il gas. Per i beni non classificabili in tali categorie continua ad applicarsi l'articolo 102.
 
-8. Per i costi incrementativi capitalizzati successivamente all'entrata in funzione dei beni di cui al comma 1 le quote di ammortamento sono determinate in base alla vita utile residua dei beni
+8. Per i costi incrementativi capitalizzati successivamente all'entrata in funzione dei beni di cui al comma 1 le quote di ammortamento sono determinate in base alla vita utile residua dei beni (100)
