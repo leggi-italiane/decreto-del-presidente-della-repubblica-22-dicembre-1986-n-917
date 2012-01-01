@@ -22,7 +22,7 @@
 - [Art. 13-ter.](art-013-ter.md)
 - [Art. 15. · (Detrazioni per oneri)](art-015.md)
 - [Art. 16. · Detrazioni per canoni di locazione](art-016.md)
-- [Art. 16-bis.](art-016-bis.md)
+- [art. 16-bis](art-016-bis.md)
 - [Art. 17. · Tassazione separata](art-017.md)
 - [Art. 17-bis.](art-017-bis.md)
 - [Art. 18. · Imposizione sostitutiva dei redditi di capitale di fonte estera](art-018.md)
