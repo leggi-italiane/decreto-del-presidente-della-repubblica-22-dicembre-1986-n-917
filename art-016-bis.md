@@ -4,7 +4,11 @@
 
 a) di cui alle lett. a) b), c) e d) dell'articolo 3 del decreto del Presidente della Repubblica 6 giugno 2001, n. 380, effettuati sulle parti comuni di edificio residenziale di cui all'articolo 1117 del codice civile;
 
-b) di cui alle lettere b),c) ed) dell'articolo 3 del decreto del Presidente della Repubblica 6 giugno 2001, n. 380, effettuati sulle singole unita' immobiliari residenziali di qualsiasi categoria catastale, anche rurali, e sulle loro pertinenze;
+b) di cui alle lettere b),
+
+c) e
+
+d) dell'articolo 3 del decreto del Presidente della Repubblica 6 giugno 2001, n. 380, effettuati sulle singole unita' immobiliari residenziali di qualsiasi categoria catastale, anche rurali, e sulle loro pertinenze;
 
 c) necessari alla ricostruzione o al ripristino dell'immobile danneggiato a seguito di eventi calamitosi, ancorche' non rientranti nelle categorie di cui alle lettere a) e b) del presente comma, sempreche' sia stato dichiarato lo stato di emergenza, anche anteriormente alla data di entrata in vigore della presente disposizione;
 
@@ -17,6 +21,10 @@ f) relativi all'adozione di misure finalizzate a prevenire il rischio del compim
 g) relativi alla realizzazione di opere finalizzate alla cablatura degli edifici, al contenimento dell'inquinamento acustico;
 
 h) relativi alla realizzazione di opere finalizzate al conseguimento di risparmi energetici con particolare riguardo all'installazione di impianti basati sull'impiego delle fonti rinnovabili di energia. Le predette opere possono essere realizzate anche in assenza di opere edilizie propriamente dette, acquisendo idonea documentazione attestante il conseguimento di risparmi energetici in applicazione della normativa vigente in materia;
+
+i) relativi all'adozione di misure antisismiche con particolare riguardo all'esecuzione di opere per la messa in sicurezza statica, in particolare sulle parti strutturali, per la redazione della documentazione obbligatoria atta a comprovare la sicurezza statica del patrimonio edilizio, nonche' per la realizzazione degli interventi necessari al rilascio della suddetta documentazione. Gli interventi relativi all'adozione di misure antisismiche e all'esecuzione di opere per la messa in sicurezza statica devono essere realizzati sulle parti strutturali degli edifici o complessi di edifici collegati strutturalmente e comprendere interi edifici e, ove riguardino i centri storici, devono essere eseguiti sulla base di progetti unitari e non su singole unita' immobiliari;
+
+l) di bonifica dall'amianto e di esecuzione di opere volte ad evitare gli infortuni domestici.
 
 2. Tra le spese sostenute di cui al comma 1 sono comprese quelle di progettazione e per prestazioni professionali connesse all'esecuzione delle opere edilizie e alla messa a norma degli edifici ai sensi della legislazione vigente in materia.
 
