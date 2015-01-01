@@ -5,3 +5,5 @@
 2. I soggetti di cui al presente articolo assolvono il loro debito d'imposta in euro.
 
 3. Ai fini del presente articolo si considerano iscritte nei registri anagrafici del comune di Campione d'Italia anche le persone fisiche aventi domicilio fiscale nel medesimo comune le quali, gia' residenti nel comune di Campione d'Italia, sono iscritte nell'anagrafe degli italiani residenti all'estero (AIRE) dello stesso comune e residenti nel Canton Ticino della Confederazione elvetica.
+
+3-bis. Ai fini dell'imposta sul reddito delle persone fisiche, i redditi di pensione e di lavoro prodotti in euro dai soggetti di cui al presente articolo concorrono a formare il reddito complessivo per l'importo eccedente 6.700 euro. La disposizione del primo periodo si applica a decorrere dal 1º gennaio 2015
