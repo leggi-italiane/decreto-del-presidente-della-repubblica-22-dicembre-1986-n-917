@@ -139,7 +139,7 @@
 - [Art. 111. · Imprese di assicurazioni](art-111.md)
 - [Art. 111-bis.](art-111-bis.md)
 - [Art. 111-ter.](art-111-ter.md)
-- [Art. 112. · (Operazioni fuori bilancio)](art-112.md)
+- [Art. 112. · Strumenti finanziari derivati](art-112.md)
 - [Art. 113. · (Partecipazioni acquisite per il recupero di crediti bancari).](art-113.md)
 - [Art. 114. · (Banca d'Italia e Ufficio italiano dei cambi)](art-114.md)
 - [Art. 115. · Opzione per la trasparenza fiscale](art-115.md)
