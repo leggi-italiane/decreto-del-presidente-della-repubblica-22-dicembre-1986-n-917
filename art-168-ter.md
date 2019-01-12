@@ -1,14 +1,14 @@
-## Art. 168-ter. · (Esenzione degli utili e delle perdite delle stabili organizzazioni di imprese residenti).
+## Art. 168-ter. · (Esenzione degli utili e delle perdite delle stabili organizzazioni di imprese residenti)
 
 1. Un'impresa residente nel territorio dello Stato puo' optare per l'esenzione degli utili e delle perdite attribuibili a tutte le proprie stabili organizzazioni all'estero.
 
 2. L'opzione e' irrevocabile ed e' esercitata al momento di costituzione della stabile organizzazione, con effetto dal medesimo periodo d'imposta.
 
-3. Quando la stabile organizzazione e' localizzata in Stati o territori inclusi nel decreto o nel provvedimento emanati ai sensi dell'articolo 167, comma 4, o quando la stabile organizzazione e' localizzata in stati o territori diversi da quelli ivi richiamati e ricorrono congiuntamente le condizioni di cui al comma 8-bis del medesimo articolo 167, l'opzione di cui al comma 1 si esercita, relativamente a tali stabili organizzazioni, a condizione che ricorrano le esimenti di cui ai commi 5, lettere a) o b), o 8-ter del citato articolo.
+3. Quando la stabile organizzazione soddisfa le condizioni di cui al comma 4 dell'articolo 167, l'opzione di cui al comma 1 si esercita, relativamente a tali stabili organizzazioni, a condizione che ricorra l'esimente di cui al comma 5 del citato articolo 167.
 
-4. Le imprese che esercitano l'opzione di cui al comma 1 applicano alle proprie stabili organizzazioni, in assenza delle esimenti richiamate nel comma 3, le disposizioni dell'articolo 167.
+4. Le imprese che esercitano l'opzione di cui al comma 1 applicano alle proprie stabili organizzazioni, in assenza dell'esimente richiamata nel comma 3, le disposizioni dell'articolo 167.
 
-5. Nel caso di esercizio dell'opzione di cui al comma 1 con riferimento alle stabili organizzazioni per le quali sono state disapplicate le disposizioni di cui all'articolo 167, si applicano, sussistendone le condizioni, le disposizioni degli articoli 47, comma 4, e 89, comma 3.
+5. Nel caso di esercizio dell'opzione di cui al comma 1 con riferimento alle stabili organizzazioni per le quali risulti integrato il requisito del comma 1 dell'articolo 47-bis e non si siano rese applicabili le disposizioni di cui all'articolo 167, si applicano, sussistendone le condizioni, le disposizioni degli articoli 47, comma 4, e 89, comma 3.
 
 6. Per le stabili organizzazioni gia' esistenti, l'opzione di cui al comma 1 puo' essere esercitata entro il secondo periodo d'imposta successivo a quello in corso alla data di entrata in vigore delle presenti disposizioni, con effetto dal periodo d'imposta in corso a quello di esercizio della stessa. L'esercizio dell'opzione non determina in se' alcun realizzo di plusvalenze e minusvalenze.
 
