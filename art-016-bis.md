@@ -30,6 +30,8 @@ l) di bonifica dall'amianto e di esecuzione di opere volte ad evitare gli infort
 
 3. La detrazione di cui al comma 1 spetta anche nel caso di interventi di restauro e risanamento conservativo e di ristrutturazione edilizia di cui di cui alle lettere c) e d) del comma 1 dell'articolo 3 del decreto del Presidente della Repubblica 6 giugno 2001, n. 380, riguardanti interi fabbricati, eseguiti da imprese di costruzione o ristrutturazione immobiliare e da cooperative edilizie, che provvedano entro diciotto mesi dalla data di termine dei lavori alla successiva alienazione o assegnazione dell'immobile. La detrazione spetta al successivo acquirente o assegnatario delle singole unita' immobiliari, in ragione di un'aliquota del 36 per cento del valore degli interventi eseguiti, che si assume in misura pari al 25 per cento del prezzo dell'unita' immobiliare risultante nell'atto pubblico di compravendita o di assegnazione e, comunque, entro l'importo massimo di 48.000 euro.
 
+3-bis. La detrazione di cui al comma 1 spetta, nella misura del 50 per cento, anche per interventi di sostituzione del gruppo elettrogeno di emergenza esistente con generatori di emergenza a gas di ultima generazione
+
 4. Nel caso in cui gli interventi di cui al comma 1 realizzati in ciascun anno consistano nella mera prosecuzione di interventi iniziati in anni precedenti, ai fini del computo del limite massimo delle spese ammesse a fruire della detrazione si tiene conto anche delle spese sostenute negli stessi anni.
 
 5. Se gli interventi di cui al comma 1 sono realizzati su unita' immobiliari residenziali adibite promiscuamente all'esercizio dell'arte o della professione, ovvero all'esercizio dell'attivita' commerciale, la detrazione spettante e' ridotta al 50 per cento.
