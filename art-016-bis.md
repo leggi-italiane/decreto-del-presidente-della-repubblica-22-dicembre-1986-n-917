@@ -32,6 +32,8 @@ l) di bonifica dall'amianto e di esecuzione di opere volte ad evitare gli infort
 
 3-bis. La detrazione di cui al comma 1 spetta, nella misura del 50 per cento, anche per interventi di sostituzione del gruppo elettrogeno di emergenza esistente con generatori di emergenza a gas di ultima generazione.
 
+3-ter. Per le spese agevolate ai sensi del presente articolo sostenute dal 1° gennaio 2028 al 31 dicembre 2033, escluse quelle di cui al comma 3-bis, l'aliquota di detrazione e' ridotta al 30 per cento
+
 4. Nel caso in cui gli interventi di cui al comma 1 realizzati in ciascun anno consistano nella mera prosecuzione di interventi iniziati in anni precedenti, ai fini del computo del limite massimo delle spese ammesse a fruire della detrazione si tiene conto anche delle spese sostenute negli stessi anni.
 
 5. Se gli interventi di cui al comma 1 sono realizzati su unita' immobiliari residenziali adibite promiscuamente all'esercizio dell'arte o della professione, ovvero all'esercizio dell'attivita' commerciale, la detrazione spettante e' ridotta al 50 per cento.
