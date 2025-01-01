@@ -4,11 +4,7 @@
 
 a) di cui alle lett. a) b), c) e d) dell'articolo 3 del decreto del Presidente della Repubblica 6 giugno 2001, n. 380, effettuati sulle parti comuni di edificio residenziale di cui all'articolo 1117 del codice civile;
 
-b) di cui alle lettere b),
-
-c) e
-
-d) dell'articolo 3 del decreto del Presidente della Repubblica 6 giugno 2001, n. 380, effettuati sulle singole unita' immobiliari residenziali di qualsiasi categoria catastale, anche rurali, e sulle loro pertinenze;
+b) di cui alle lettere b ), c ) e d ) dell'articolo 3 del decreto del Presidente della Repubblica 6 giugno 2001, n. 380, effettuati sulle singole unita' immobiliari residenziali di qualsiasi categoria catastale, anche rurali, e sulle loro pertinenze;
 
 c) necessari alla ricostruzione o al ripristino dell'immobile danneggiato a seguito di eventi calamitosi, ancorche' non rientranti nelle categorie di cui alle lettere a) e b) del presente comma, sempreche' sia stato dichiarato lo stato di emergenza, anche anteriormente alla data di entrata in vigore della presente disposizione;
 
@@ -32,7 +28,7 @@ l) di bonifica dall'amianto e di esecuzione di opere volte ad evitare gli infort
 
 3-bis. La detrazione di cui al comma 1 spetta, nella misura del 50 per cento, anche per interventi di sostituzione del gruppo elettrogeno di emergenza esistente con generatori di emergenza a gas di ultima generazione.
 
-3-ter. Per le spese agevolate ai sensi del presente articolo sostenute dal 1° gennaio 2028 al 31 dicembre 2033, escluse quelle di cui al comma 3-bis, l'aliquota di detrazione e' ridotta al 30 per cento
+3-ter. Per le spese agevolate ai sensi del presente articolo sostenute dal 1° gennaio 2025 al 31 dicembre 2033, escluse quelle di cui al comma 3-bis, l'aliquota di detrazione e' ridotta al 30 per cento.
 
 4. Nel caso in cui gli interventi di cui al comma 1 realizzati in ciascun anno consistano nella mera prosecuzione di interventi iniziati in anni precedenti, ai fini del computo del limite massimo delle spese ammesse a fruire della detrazione si tiene conto anche delle spese sostenute negli stessi anni.
 
