@@ -1,4 +1,4 @@
-## Art. 54-ter. · (Rimborsi e riaddebiti).
+## Art. 54-ter. · (Rimborsi e riaddebiti)
 
 1. Le spese di cui all'articolo 54, comma 2, lettere b) e c), non sono deducibili dal reddito di lavoro autonomo del soggetto che le sostiene, salvo quanto previsto nel presente articolo.
 
@@ -35,3 +35,5 @@ l) in caso di ristrutturazione dei debiti del consumatore di cui all'articolo 67
 4. Le disposizioni di cui al comma 3 valgono per gli istituti di diritto estero equivalenti previsti in Stati o territori con i quali esiste un adeguato scambio di informazioni.
 
 5. Le spese di cui all'articolo 54, comma 2, lettera b), di importo, comprensivo del compenso a esse relative, non superiore a 2.500 euro che non sono rimborsate dal committente entro un anno dalla loro fatturazione sono in ogni caso deducibili a partire dal periodo di imposta nel corso del quale scade il detto periodo annuale.
+
+5-bis. Nei casi disciplinati dai commi 2 e 5 le spese, sostenute nel territorio dello Stato, relative a vitto, alloggio, viaggio e trasporto mediante autoservizi pubblici non di linea di cui all'articolo 1 della legge 15 gennaio 1992, n. 21, sono deducibili a condizione che i pagamenti siano stati eseguiti con versamento bancario o postale ovvero mediante altri sistemi di pagamento previsti dall'articolo 23 del decreto legislativo 9 luglio 1997, n. 241.
