@@ -1,7 +1,5 @@
 ## Art. 47-bis. · (Disposizioni in materia di regimi fiscali privilegiati)
 
-.
-
 1. I regimi fiscali di Stati o territori, diversi da quelli appartenenti all'Unione europea ovvero da quelli aderenti allo Spazio economico europeo con i quali l'Italia abbia stipulato un accordo che assicuri un effettivo scambio di informazioni, si considerano privilegiati:
 
 a) nel caso in cui l'impresa o l'ente non residente o non localizzato in Italia sia sottoposto a controllo ai sensi dell'articolo 167, comma 2, da parte di un partecipante residente o localizzato in Italia, laddove si verifichi la condizione di cui al comma 4, lettera a), del medesimo articolo 167;
@@ -14,4 +12,4 @@ a) il soggetto non residente svolga un'attivita' economica effettiva, mediante l
 
 b) dalle partecipazioni non consegua l'effetto di localizzare i redditi in Stati o territori a regime fiscale privilegiato di cui al comma 1.
 
-3. Ai fini del comma 2, il contribuente puo' interpellare l'amministrazione ai sensi dell'articolo 11, comma 1, lettera b), della legge 27 luglio 2000, n. 212.
+3. Ai fini del comma 2, il contribuente puo' interpellare l'amministrazione ai sensi dell'articolo 11, comma 1, lettera e) , della legge 27 luglio 2000, n. 212.
