@@ -28,4 +28,12 @@ c) le somme investite nelle piccole e medie imprese innovative, detraibili ai se
 
 5. Ai fini del computo dell'ammontare complessivo degli oneri e delle spese di cui al comma 1 del presente articolo, per le spese detraibili ai sensi dell'articolo 16-bis ovvero di altre disposizioni normative, la cui detrazione e' ripartita in piu' annualita', rilevano le rate di spesa riferite a ciascun anno. Sono comunque esclusi dal predetto computo gli oneri detraibili ai sensi dell'articolo 15, commi 1, lettere a) e b), e 1-ter, sostenuti in dipendenza di prestiti o mutui contratti fino al 31 dicembre 2024, i premi di assicurazione detraibili ai sensi dell'articolo 15, comma 1, lettere f) e f-bis), sostenuti in dipendenza di contratti stipulati fino al 31 dicembre 2024 nonche' le rate delle spese detraibili ai sensi dell'articolo 16-bis ovvero di altre disposizioni normative, sostenute fino al 31 dicembre 2024.
 
+5-bis. Per i contribuenti titolari di un reddito complessivo superiore a 200.000 euro e' diminuito di un importo pari a 440 euro l'ammontare della detrazione dall'imposta lorda, determinato tenendo conto di quanto previsto dai commi da 1 a 5 del presente articolo e dall'articolo 15, comma 3-bis, spettante in relazione ai seguenti oneri:
+
+a) gli oneri la cui detraibilita' e' fissata nella misura del 19 per cento dal presente testo unico o da qualsiasi altra disposizione fiscale, fatta eccezione per le spese sanitarie di cui all'articolo 15, comma 1, lettera c);
+
+b) le erogazioni liberali in favore dei partiti politici, di cui all'articolo 11 del decreto-legge 28 dicembre 2013, n. 149, convertito, con modificazioni, dalla legge 21 febbraio 2014, n. 13;
+
+c) i premi di assicurazione per rischio eventi calamitosi, di cui all'articolo 119, comma 4, quinto periodo, del decreto-legge 19 maggio 2020, n. 34, convertito, con modificazioni, dalla legge 17 luglio 2020, n. 77.
+
 6. Ai fini del presente articolo il reddito complessivo e' assunto al netto del reddito dell'unita' immobiliare adibita ad abitazione principale e di quello delle relative pertinenze, di cui all'articolo 10, comma 3-bis, del presente testo unico.
