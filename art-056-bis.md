@@ -10,6 +10,6 @@
 
 3-ter. Il reddito derivante dalla produzione e cessioni di beni di cui all'articolo 32, comma 2, lettera b-ter), oltre il limite ivi indicato, e' determinato applicando all'ammontare dei corrispettivi delle operazioni registrate o soggette a registrazione agli effetti dell'imposta sul valore aggiunto il coefficiente di redditivita' del 25 per cento.
 
-4. Le disposizioni del presente articolo si applicano anche ai soggetti che hanno esercitato l'opzione di cui all'articolo 1, comma 1093, della legge 27 dicembre 2006, n. 296.
+4. Le disposizioni del presente articolo si applicano agli imprenditori individuali, alle societa' semplici e ai soggetti che hanno esercitato l'opzione di cui all'articolo 1, comma 1093, della legge 27 dicembre 2006, n. 296.
 
 5. Il contribuente ha facolta' di non avvalersi delle disposizioni di cui al presente articolo. In tal caso l'opzione o la revoca per la determinazione del reddito nel modo normale si esercitano con le modalita' stabilite dal regolamento recante norme per il riordino della disciplina delle opzioni in materia di imposta sul valore aggiunto e di imposte dirette, di cui al decreto del Presidente della Repubblica 10 novembre 1997, n. 442, e successive modificazioni.
